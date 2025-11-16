@@ -1,7 +1,7 @@
 function fooBar() {
 	let counter = -1;
 
-	while (counter < 10) {
+	while (counter < 30) {
 		console.log("count is " + counter);
 		counter += 2;
 	}
@@ -16,3 +16,4 @@ if (new Date().getMonth() === 20) {
 document.getElementsByTagName("button")[0].addEventListener("click", () => {
 	alert("hi");
 });
+
